@@ -16,3 +16,9 @@ lib/
 - globalsearch للمقالات فقط؛ البحث في الصوتيات محلي.
 - لا يوجد مسار للمناشط القادمة.
 - الأغلفة متفاوتة النسب؛ لا تُقصّ على نسبة واحدة.
+
+# للدفعة 4 (إعداد أندرويد)
+- أذونات INTERNET و WAKE_LOCK و FOREGROUND_SERVICE و FOREGROUND_SERVICE_MEDIA_PLAYBACK.
+- خدمة audio_service ومستقبل أزرار الوسائط في AndroidManifest.
+- MainActivity ترث AudioServiceActivity.
+- ملف البناء يُنشأ يدوياً (فك الضغط لا ينسخ .github)، ويُشغّل بـ workflow_dispatch.
